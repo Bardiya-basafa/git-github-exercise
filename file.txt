@@ -2,5 +2,4 @@ first commit from setayeshakabenshi:features
 second commit from setayeshakabenshi:features
 third commit from setayeshakabenshi:features (will not be pushed)
 forth commit from setayeshakabenshi:features (will not be pushed)
-fifth commit from setayeshakabenshi:develop
-sixth commit from setayeshakabenshi:develop
+this has been written after resolving the conflict on branch features and develop in github
