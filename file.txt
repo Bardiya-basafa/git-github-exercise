@@ -4,4 +4,4 @@ third commit from setayeshakabenshi:features (will not be pushed)
 forth commit from setayeshakabenshi:features (will not be pushed)
 fifth commit from setayeshakabenshi:features
 sixth commit from setayeshakabenshi:features
-commiting from local repo on branch features
+the commit after the merging on branch features
